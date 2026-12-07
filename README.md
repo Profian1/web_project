@@ -16,12 +16,14 @@
 
 ### Group Members
 
-| # | Full Name | Registration Number | Role / Contribution |
+| # | Full Name | Registration Number |
 | :-: | :--- | :--- | :--- |
-| 1 | _[Enter Group Member 1 Name]_ | _[Enter Registration Number]_ | _[e.g., Backend & Database Architecture]_ |
-| 2 | _[Enter Group Member 2 Name]_ | _[Enter Registration Number]_ | _[e.g., POS, Stock & Debt Modules]_ |
-| 3 | _[Enter Group Member 3 Name]_ | _[Enter Registration Number]_ | _[e.g., Frontend UI, Reports & Printing]_ |
-| 4 | _[Enter Group Member 4 Name]_ | _[Enter Registration Number]_ | _[e.g., Testing, Documentation & Deployment]_ |
+| 1 | _[Lorna Wanjiku]_ | _[CT100/G/21509/24]_ |
+| 2 | _[Jacqueline Gitonga]_ | _[CT100/G/21937/24]_ | 
+| 3 | _[Rose Masese]_ | _[CT100/G/22000/24]_ | 
+| 4 | _[Zipporah Nyabuto]_ | _[CT100/G/21640/24 ]_ | 
+| 5 | _[Ian Ngechu ]_ | _[CT/100/G/22266/24]_ |
+| 6 | _[Vivian Nyambura]_ | _[CT100/G/22668/24]_ |
 
 > **Note:** Replace the placeholder entries above with each group member's official full name and registration number before final submission.
 
